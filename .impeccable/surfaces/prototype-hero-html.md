@@ -2,7 +2,7 @@
 version: 1
 slug: "prototype-hero-html"
 primary_target: "prototype/hero.html"
-related_targets: []
+related_targets: ["app/page.tsx","components/Hero.tsx"]
 ---
 
 # Surface: homepage scroll hero (prototype/hero.html)
@@ -32,3 +32,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 - **Reduced motion.** The opening copy sits on the still's black floor directly beneath the frame, not over it. The final-frame rig spans 17–61% of the width, exactly where the copy would sit.
 - **Nav monogram.** Recoloured for white as the spec says: no black square, V and key in ink, swoosh in its own colours. The menu (black) keeps the badge.
 - **Quote target.** `#quote` is now a "Request a quote" section that embeds the JotForm quote form 200065780983156. The client list moved to `#clients`.
+
+## Port to Next.js (app/page.tsx)
+- The hero is ported as `components/Hero.tsx` with the same constants, timeline, framing and reduced-motion still. The prototype's recorder mode is dropped.
+- Below the hero, the homepage carries the rest of content.md's index page as rail sections: clients, why, events, where we work, insurance, quote, already parked and careers. The real team photos are in why and events.

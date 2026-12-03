@@ -1,0 +1,27 @@
+[
+  {
+    "created_at": "2026-12-03T18:54:51.54612Z",
+    "display_name": "Bytedance Image Upscale",
+    "id": "c62a1157-e221-43a4-86b0-039fb8ea63a1",
+    "job_type": "bytedance_image_upscale",
+    "min_result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3MietpPVowkhyt2lD8agWDFLwcK/hf_20261203_185451_c62a1157-e221-43a4-86b0-039fb8ea63a1_min.webp",
+    "params": {
+      "height": 2160,
+      "medias": [
+        {
+          "data": {
+            "id": "fc50f9e7-6781-4d2a-ba46-a45e292e3de8",
+            "type": "media_input",
+            "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3MietpPVowkhyt2lD8agWDFLwcK/fc50f9e7-6781-4d2a-ba46-a45e292e3de8.jpg"
+          },
+          "role": "image"
+        }
+      ],
+      "remove_bg": false,
+      "resolution": "2k",
+      "width": 3248
+    },
+    "result_url": "https://d8j0ntlcm91z4.cloudfront.net/user_3MietpPVowkhyt2lD8agWDFLwcK/hf_20261203_185451_c62a1157-e221-43a4-86b0-039fb8ea63a1.png",
+    "status": "completed"
+  }
+]

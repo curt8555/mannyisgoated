@@ -7,7 +7,8 @@
         "rule": "gradient-text",
         "value": "*",
         "files": [
-          "prototype/hero.html"
+          "prototype/hero.html",
+          "app/globals.css"
         ],
         "createdAt": "2026-12-03T18:16:26.200Z",
         "reason": "card red-to-white text sweep is the approved signature interaction in docs/hero-prompt.md; text resolves to solid white once a card arrives"
