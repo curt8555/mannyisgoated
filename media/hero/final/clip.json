@@ -1,0 +1,16 @@
+{
+  "src": "hero-1080.mp4",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "frames": 167,
+  "duration": 6.9583,
+  "edgeStart": 0.8009,
+  "edgeEnd": 0.5306,
+  "edgeHoldUntil": 3.542,
+  "settleTime": 6.458,
+  "rigLeft": 0.1677,
+  "rigRight": 0.6094,
+  "podiumLeft": 0.6224,
+  "podiumRight": 0.6849
+}
