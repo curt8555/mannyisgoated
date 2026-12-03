@@ -1,0 +1,66 @@
+/*
+  USA Valet Parking: JotForm theme.
+  Paste into each form: Form Designer > Styles > Inject CSS
+  (forms 200065780983156, 263336405659059, 211165423358149, 40365051145142, 263337274862060).
+  Matches the site: white ground, black ink, one red action, square corners, Inter.
+  Note: JotForm loads its own fonts; Inter is requested from Google Fonts here.
+*/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+html, body, .form-all { background: #fff !important; }
+.form-all {
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif !important;
+  color: #000 !important;
+  max-width: 720px !important;
+  box-shadow: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+}
+.form-header-group { display: none !important; } /* the page already carries the heading */
+
+.form-label, .form-label-top {
+  font: 500 11px/1.3 Inter, sans-serif !important;
+  letter-spacing: .1em !important;
+  text-transform: uppercase !important;
+  color: #3d3d3d !important;
+  margin-bottom: 10px !important;
+}
+.form-required { color: #c40000 !important; }
+.form-sub-label { font-size: 12px !important; color: #3d3d3d !important; }
+
+.form-textbox, .form-textarea, .form-dropdown,
+.form-line input[type="text"], .form-line input[type="email"], .form-line input[type="tel"] {
+  border: 0 !important;
+  border-bottom: 1px solid rgba(0,0,0,.35) !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  font: 400 17px/1.4 Inter, sans-serif !important;
+  color: #000 !important;
+  padding: 10px 0 !important;
+  min-height: 44px !important;
+}
+.form-textbox:focus, .form-textarea:focus, .form-dropdown:focus {
+  border-bottom-color: #000 !important;
+  outline: 2px solid #000 !important;
+  outline-offset: 4px !important;
+}
+.form-line-error .form-textbox, .form-line-error .form-textarea { border-bottom-color: #c40000 !important; }
+.form-error-message { background: none !important; color: #c40000 !important; font-size: 13px !important; }
+
+.form-submit-button, .submit-button {
+  background: #c40000 !important;
+  color: #fff !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  min-height: 52px !important;
+  padding: 0 32px !important;
+  font: 500 12px/1 Inter, sans-serif !important;
+  letter-spacing: .1em !important;
+  text-transform: uppercase !important;
+  box-shadow: none !important;
+}
+.form-submit-button:hover { background: #a80000 !important; }
+
+.form-checkbox + label::before, .form-radio + label::before { border-radius: 0 !important; border-color: #000 !important; }
+.form-checkbox:checked + label::before, .form-radio:checked + label::before { background: #000 !important; }
