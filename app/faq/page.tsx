@@ -23,7 +23,7 @@ export default function Faq() {
         <PageHead
           image={still}
           alt="A USA Valet attendant holding an umbrella over a guest stepping out of a black sedan, beside the valet podium and its umbrella"
-          floor={0.1539}
+          floor={0.1737}
           focusX="70%"
           h1="Everything a first-time host asks us."
           lede="Most people hire a valet once or twice in their life. Here is what it does for your event, what we bring, how we're insured and what happens on the rare night something goes wrong."
@@ -34,6 +34,7 @@ export default function Faq() {
 
         <SubNav
           name="Event valet, explained"
+          short="Event FAQ"
           links={[
             { href: "#benefits", label: "Why valet" },
             { href: "#faq", label: "Questions" },
@@ -45,25 +46,22 @@ export default function Faq() {
         <section className="sec w pg" id="benefits" aria-labelledby="benefits-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">Why hosts add valet</p>
               <h2 className="h2" id="benefits-title">Ten things valet does for an event.</h2>
             </div>
-            <ol className="grid5" style={{ rowGap: "calc(64 * var(--u))" }}>
-              {TEN.map((t, i) => (
-                <li className="fact" key={t.title}>
-                  <span className="num" aria-hidden="true">{i + 1}</span>
+            <ul className="ten">
+              {TEN.map((t) => (
+                <li key={t.title}>
                   <h3 className="h3">{t.title}</h3>
                   <p className="body">{t.body}</p>
                 </li>
               ))}
-            </ol>
+            </ul>
           </div>
         </section>
 
         <section className="sec b pg" id="insurance" aria-labelledby="insurance-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">Our insurance</p>
               <h2 className="h2" id="insurance-title">What we carry, in plain numbers.</h2>
             </div>
             <ul className="steps">

@@ -6,12 +6,13 @@ import { FORMS, INSURANCE_LINE, PHONE, PHONE_HREF } from "@/content/site";
 import type { ServicePage } from "@/content/services";
 
 const CTA = { href: "#contact", label: "Request a proposal", short: "Proposal" };
+const SHORT = { hotels: "Hotels", restaurants: "Restaurants", hospitals: "Hospitals", offices: "Offices", parking: "Parking" } as const;
 
 /** Shared template for hotels, restaurants, hospitals, offices and parking. */
 export default function ServicePageView({
-  page, image, floor, focusX, photo,
+  page, image, floor, focusX, anchor, photo,
 }: {
-  page: ServicePage; image: StaticImageData; floor: number; focusX?: string;
+  page: ServicePage; image: StaticImageData; floor: number; focusX?: string; anchor?: "left" | "right";
   photo?: { src: StaticImageData; alt: string };
 }) {
   const answered = new Set(page.pairs);
@@ -24,13 +25,14 @@ export default function ServicePageView({
       <a className="skip" href="#solve">Skip to content</a>
       <Nav cta={CTA} />
       <main>
-        <PageHead image={image} alt={page.imageAlt} floor={floor} focusX={focusX} h1={page.h1} lede={page.lede} proof={page.proof}>
+        <PageHead image={image} alt={page.imageAlt} floor={floor} focusX={focusX} anchor={anchor} h1={page.h1} lede={page.lede} proof={page.proof}>
           <a className="btn btn-red" href="#contact">Request a proposal</a>
           <a className="btn btn-line" href={PHONE_HREF}>Call {PHONE}</a>
         </PageHead>
 
         <SubNav
           name={page.name}
+          short={SHORT[page.slug]}
           links={[
             { href: "#solve", label: "What we solve" },
             { href: "#get", label: "What you get" },
@@ -42,11 +44,9 @@ export default function ServicePageView({
         <section className="pairs pg" aria-label="What we solve, and what you get">
           <div className="prow phead-row">
             <div className="pw" id="solve">
-              <p className="rlabel">What we solve</p>
               <h2 className="h2 after-h2">{page.solve.h2}</h2>
             </div>
             <div className="pb" id="get">
-              <p className="rlabel">What you get</p>
               <h2 className="h2 after-h2">{page.get.h2}</h2>
             </div>
           </div>
@@ -80,11 +80,16 @@ export default function ServicePageView({
           </section>
         )}
 
+        {photo && (
+          <section className={`sec pg photo-band ${tone(0) === "b" ? "w" : "b"}`} aria-label="Our team">
+            <div className="wrap"><Photo src={photo.src} alt={photo.alt} /></div>
+          </section>
+        )}
+
         {page.blocks.map((b, i) => (
           <section className={`sec pg ${tone(i)}`} id={b.id} aria-labelledby={`${b.id}-title`} key={b.id}>
             <div className="wrap">
               <div className="rail">
-                <p className="rlabel">{b.label}</p>
                 <div>
                   <h2 className="h2" id={`${b.id}-title`}>{b.h2}</h2>
                   {b.intro && <p className="lede">{b.intro}</p>}
@@ -104,17 +109,11 @@ export default function ServicePageView({
 
         <FormSection
           id="contact"
-          label="Request a proposal"
           h2={page.contactH2}
           formId={FORMS.quote}
           formTitle="USA Valet proposal request form"
           linkLabel="Open the proposal form"
-          aside={
-            <>
-              <p className="small ins">{INSURANCE_LINE}</p>
-              {photo && <Photo src={photo.src} alt={photo.alt} />}
-            </>
-          }
+          aside={<p className="small ins">{INSURANCE_LINE}</p>}
         >
           We will walk the property with you and come back with a staffing plan and the numbers.
         </FormSection>

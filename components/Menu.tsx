@@ -15,7 +15,9 @@ export default function Menu({ cta }: { cta: Cta }) {
   const panel = useRef<HTMLDivElement>(null);
   const path = usePathname();
 
-  useEffect(() => { setOpen(false); }, [path]);
+  // close on navigation: compare against the path the menu last saw, during render
+  const [seenPath, setSeenPath] = useState(path);
+  if (path !== seenPath) { setSeenPath(path); setOpen(false); }
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";

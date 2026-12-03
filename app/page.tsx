@@ -67,7 +67,6 @@ export default function Home() {
         <section className="sec w pg" id="why" aria-labelledby="why-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">Why USA Valet</p>
               <h2 className="h2" id="why-title">Four things our clients hire us for.</h2>
             </div>
             <div className="media2">
@@ -80,7 +79,6 @@ export default function Home() {
         <section className="sec b pg" id="events" aria-labelledby="events-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">Planning an event?</p>
               <div>
                 <h2 className="h2" id="events-title">The night begins before anyone walks in.</h2>
                 <p className="lede">A guest who hunted for a space and walked through a dark, unfamiliar lot arrives in a different mood than one who was greeted at the door. If the goal of the evening is giving, celebrating or impressing, that mood matters.</p>
@@ -101,7 +99,6 @@ export default function Home() {
         <section className="sec w pg" id="area" aria-labelledby="area-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">Where we work</p>
               <div>
                 <h2 className="h2" id="area-title">Based in Sacramento. Working all of Northern California.</h2>
                 <p className="lede">Our crews travel. If your property or event is anywhere from the Bay Area to the Oregon border, we cover it.</p>
@@ -114,7 +111,6 @@ export default function Home() {
         <section className="sec b pg" id="insured" aria-labelledby="insured-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">Fully insured</p>
               <h2 className="h2" id="insured-title">Every car is covered while we have the keys.</h2>
             </div>
             <ul className="figs">
@@ -130,7 +126,6 @@ export default function Home() {
 
         <FormSection
           id="quote"
-          label="Get a quote"
           h2="Tell us about your event or property."
           formId={FORMS.quote}
           formTitle="USA Valet quote request form"

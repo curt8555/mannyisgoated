@@ -56,7 +56,6 @@ export default function Tickets() {
 
         <section className="pg" id="policy" aria-labelledby="policy-title">
           <div className="sec w wrap rail" style={{ paddingBottom: "calc(72 * var(--u))" }}>
-            <p className="rlabel">Our policy</p>
             <div>
               <h2 className="h2" id="policy-title">If your car was in our system, the ticket is ours.</h2>
               <p className="lede">Every vehicle we handle is checked in and checked out digitally, with a time stamp for each. That record decides who is responsible.</p>
@@ -80,7 +79,6 @@ export default function Tickets() {
         <section className="sec b pg" id="how" aria-labelledby="how-title">
           <div className="wrap">
             <div className="rail">
-              <p className="rlabel">How the program works</p>
               <div>
                 <h2 className="h2" id="how-title">A bus drives by. A camera does the rest.</h2>
                 <p className="lede">The program is run by Sacramento Regional Transit (SacRT) and the City of Sacramento. About 100 SacRT buses carry front-facing cameras that detect vehicles stopped in bus stops and bike lanes. The footage goes to the city, a parking official reviews it, and a citation is mailed to the registered owner.</p>
@@ -92,7 +90,6 @@ export default function Tickets() {
               ))}
             </ol>
             <div className="rail" style={{ marginTop: "calc(96 * var(--u))" }}>
-              <span aria-hidden="true" />
               <div>
                 <h3 className="h3">Why valet guests get caught in it</h3>
                 <p className="lede" style={{ marginTop: 16 }}>A driver pulling up to a valet stand instinctively moves out of the travel lane so the traffic behind can pass. The space they move into is the bike lane. That moment of courtesy is exactly what the bus cameras record, and nobody is standing there to tell the driver it is a violation.</p>
@@ -103,7 +100,6 @@ export default function Tickets() {
 
         <section className="sec w pg" id="city" aria-labelledby="city-title">
           <div className="wrap rail">
-            <p className="rlabel">Working with the city</p>
             <div className="prose">
               <h2 className="h2" id="city-title" style={{ marginBottom: "calc(32 * var(--u))" }}>We support clear bike lanes. We are asking the city for fair warning.</h2>
               <p>The goals of the program are good ones. Our concern is how drivers find out. Parking officers used to walk up to a car and tell the driver to move or be ticketed, and in our experience the driver moved at once. That achieved the goal: a clear lane. A notice that arrives by mail weeks later does not clear the lane. It surprises an out-of-town visitor who had no sign and no signal that they were doing anything wrong, and who often assumes the valet must have caused it.</p>
@@ -120,7 +116,6 @@ export default function Tickets() {
 
         <section className="sec b pg" id="contest" aria-labelledby="contest-title">
           <div className="wrap rail">
-            <p className="rlabel">Contesting a ticket yourself</p>
             <div className="prose">
               <h2 className="h2" id="contest-title" style={{ marginBottom: "calc(32 * var(--u))" }}>You have 21 days, and it costs nothing to contest.</h2>
               <ul>
@@ -143,7 +138,6 @@ export default function Tickets() {
 
         <FormSection
           id="send"
-          label="Send us your ticket"
           h2="We will check it against our records."
           formId={FORMS.ticket}
           formTitle="USA Valet parking ticket form"

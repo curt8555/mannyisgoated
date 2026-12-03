@@ -19,7 +19,7 @@ STORY: The reader finds their question in seconds, reads the full answer without
 
 FIRST VIEWPORT: FAQ opens on the umbrella studio still with the H1 on its floor and the event-quote action. Tickets opens on white with the H1 at 76u and "Send us your ticket". The sticky index follows each.
 
-FORM: seed: none (pinned) — code-led Read surface inheriting the established world and the service pages' head and index; "Operate or Read surface is code-led" (new-work.md).
+FORM: unrolled, no client pin. The composition inherits the service pages' head and index and sets answers in full beside their questions; the client did not choose this structure, and that is flagged in the hand-off for their sign-off.
 
 SIGNATURE: The policy split on tickets: "We pay it" on black beside "It stays with the driver" on white.
 

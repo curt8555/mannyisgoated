@@ -13,7 +13,7 @@ export default function Page() {
     <ServicePageView
       page={page}
       image={still}
-      floor={0.1553}
+      floor={0.175}
       focusX="70%"
       photo={{ src: photo, alt: "A USA Valet attendant in the black company polo working a line of arriving cars" }}
     />
