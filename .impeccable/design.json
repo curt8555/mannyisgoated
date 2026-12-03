@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03T18:34:47.585789+00:00",
+  "title": "Design System: USA Valet Parking",
+  "extensions": {
+    "colorMeta": {
+      "studio-white": {
+        "role": "neutral",
+        "displayName": "Studio White",
+        "canonical": "#fff",
+        "tonalRamp": [
+          "#262626",
+          "#444444",
+          "#666666",
+          "#8a8a8a",
+          "#adadad",
+          "#cfcfcf",
+          "#ededed",
+          "#ffffff"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Floor Black",
+        "canonical": "#000",
+        "tonalRamp": [
+          "#000000",
+          "#141414",
+          "#262626",
+          "#3a3a3a",
+          "#575757",
+          "#7a7a7a",
+          "#a3a3a3",
+          "#d1d1d1"
+        ]
+      },
+      "cta-red": {
+        "role": "primary",
+        "displayName": "Curb Red",
+        "canonical": "#c40000",
+        "tonalRamp": [
+          "#3d0000",
+          "#610000",
+          "#850000",
+          "#a80000",
+          "#c40000",
+          "#e04a3f",
+          "#f2988f",
+          "#fbdcd8"
+        ]
+      },
+      "cta-red-deep": {
+        "role": "primary",
+        "displayName": "Curb Red, Pressed",
+        "canonical": "#a80000",
+        "tonalRamp": [
+          "#2e0000",
+          "#4f0000",
+          "#700000",
+          "#a80000",
+          "#c40000",
+          "#dc4b40",
+          "#ef9a91",
+          "#fadcd8"
+        ]
+      },
+      "accent-red": {
+        "role": "secondary",
+        "displayName": "Signal Red",
+        "canonical": "#ff3b3b",
+        "tonalRamp": [
+          "#4a0806",
+          "#751410",
+          "#a1211b",
+          "#cc2e27",
+          "#ff3b3b",
+          "#ff7468",
+          "#ffaea4",
+          "#ffe1dc"
+        ]
+      },
+      "flag-red": {
+        "role": "tertiary",
+        "displayName": "Flag Red",
+        "canonical": "#ff0000",
+        "tonalRamp": [
+          "#420000",
+          "#6b0000",
+          "#990000",
+          "#cc0000",
+          "#ff0000",
+          "#ff6150",
+          "#ffa596",
+          "#ffdfd8"
+        ]
+      },
+      "flag-blue": {
+        "role": "tertiary",
+        "displayName": "Flag Blue",
+        "canonical": "#0000fe",
+        "tonalRamp": [
+          "#00004a",
+          "#000075",
+          "#0000a3",
+          "#0000d1",
+          "#0000fe",
+          "#5d62ff",
+          "#9fa2ff",
+          "#dcdcff"
+        ]
+      },
+      "giant-grey": {
+        "role": "neutral",
+        "displayName": "Giant Grey",
+        "canonical": "#e9e9e9",
+        "tonalRamp": [
+          "#2b2b2b",
+          "#4d4d4d",
+          "#707070",
+          "#949494",
+          "#b8b8b8",
+          "#d4d4d4",
+          "#e9e9e9",
+          "#f7f7f7"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite",
+        "canonical": "#3d3d3d",
+        "tonalRamp": [
+          "#1a1a1a",
+          "#2b2b2b",
+          "#3d3d3d",
+          "#575757",
+          "#787878",
+          "#9c9c9c",
+          "#c4c4c4",
+          "#ebebeb"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "giant": {
+        "displayName": "Giant",
+        "purpose": "The passing 'WHAT WE DO' letters behind the car; darken-blended, aria-hidden, 180u on phones."
+      },
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero H1 only; 44u on phones."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads: strip lead, 'Request a quote'. 40u on phones."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service card titles, two lines reserved."
+      },
+      "menu-link": {
+        "displayName": "Menu Link",
+        "purpose": "Destinations in the full-screen menu."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Card and lead copy on the black band (13u on phones)."
+      },
+      "body-lg": {
+        "displayName": "Body Large",
+        "purpose": "Reading copy on white, 34ch measure."
+      },
+      "facts": {
+        "displayName": "Facts",
+        "purpose": "The hero facts line, middle-dot separated."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Filled and outline buttons."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase nav items, pills, Close."
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "Uppercase qualifier below a card title, white at 0.5."
+      },
+      "readout": {
+        "displayName": "Readout",
+        "purpose": "The MPH speed readout only."
+      }
+    },
+    "shadows": [],
+    "strokes": [
+      {
+        "name": "stroke-hairline",
+        "value": "1px solid rgba(255,255,255,.12)",
+        "purpose": "Card dividers and rules on ink (0.14 in the menu)."
+      },
+      {
+        "name": "stroke-button",
+        "value": "box-shadow: inset 0 0 0 1.5px currentColor",
+        "purpose": "Outline button stroke."
+      },
+      {
+        "name": "stroke-pill",
+        "value": "box-shadow: inset 0 0 0 1px rgba(255,255,255,.9)",
+        "purpose": "Quote pill on the band."
+      },
+      {
+        "name": "stroke-frame",
+        "value": "box-shadow: inset 0 0 0 1px rgba(0,0,0,.12)",
+        "purpose": "Embedded form frame on white."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid #ff3b3b; outline-offset: 3px",
+        "purpose": "Global :focus-visible."
+      },
+      {
+        "name": "flag-hairline",
+        "value": "max(3px, 3u); three equal parts #ff0000 / #fff / #0000fe",
+        "purpose": "Once, across the top of the page."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "System ease for every CSS transition: buttons (0.2s), readout (0.5s), quote pill (0.6s), menu clip-path (0.7s)."
+      },
+      {
+        "name": "scrub-smoothing",
+        "value": "cur += (target - cur) * 0.2 per frame; seek only when |gap| > 1/60s and no seek pending",
+        "purpose": "Eases the clip's currentTime toward the scroll target. The video is never played."
+      },
+      {
+        "name": "timeline-A",
+        "value": "2.4 viewports",
+        "purpose": "Phase A scrubs the clip: q = clamp(scrollY / (2.4 * vh))."
+      },
+      {
+        "name": "timeline-B",
+        "value": "(stripWidth + 0.45 * vw) / vw * 1.1 viewports",
+        "purpose": "Phase B slides the services strip: r = clamp((scrollY - A*vh) / (B*vh)). Track height is (1 + A + B) * vh."
+      },
+      {
+        "name": "opening-fade",
+        "value": "wide q 0-0.12; narrow q 0.80-0.92; opacity 1->0, translateY 0->-40px",
+        "purpose": "Hero copy leaves before the car reaches it (wide) or holds on the floor until the settle pill takes over (narrow)."
+      },
+      {
+        "name": "settle",
+        "value": "q >= 0.94 sets --ph: 1",
+        "purpose": "Reveals the speed readout and the quote pill (pill rises 24px)."
+      },
+      {
+        "name": "strip-sweep",
+        "value": "strip x = vw - r*(stripW + 0.45*vw); letters x = vw - r*(lettersW + vw)",
+        "purpose": "Letters outrun the cards, so the giant type passes behind the car while the services slide in."
+      },
+      {
+        "name": "card-sweep",
+        "value": "--s = clamp((0.98 - cardLeft/vw) / 0.3, -0.4, 1.6); gradient white (s-34%) -> #ff3b3b (s-6%) -> transparent (s+26%), background-clip text",
+        "purpose": "Card text sweeps red to white as each card arrives; icon and tag fade with --io = clamp((s+0.4)/1)."
+      },
+      {
+        "name": "darken-letters",
+        "value": "color #e9e9e9; mix-blend-mode: darken",
+        "purpose": "Giant letters show only on the white studio and vanish behind the darker car, podium and valet."
+      },
+      {
+        "name": "speed-readout",
+        "value": "speed += (inst - speed) * 0.12; mph = min(99, round(speed / 32))",
+        "purpose": "Smoothed scroll speed shown as NN MPH."
+      },
+      {
+        "name": "recorder-ease",
+        "value": "cubic-bezier(.4,.05,.55,.95) over 11s, hold to 4%, hold from 96%",
+        "purpose": "Deterministic ?rec=1 drive for exporting the promo video."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "No scrub or slide: final-frame still, copy on its black floor, wrapped card grid, solid white text, no menu transition."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-or-portrait",
+        "value": "(max-width: 767px), (orientation: portrait)",
+        "purpose": "u = min(100vw/430, 1.4px); copy moves to the floor; clip 145vw at left -0.14w; JS narrow = vw < 768 || vw <= vh."
+      },
+      {
+        "name": "video-source",
+        "value": "innerWidth <= 900",
+        "purpose": "Loads hero-720.mp4 instead of hero-1080.mp4."
+      }
+    ],
+    "units": [
+      {
+        "name": "u",
+        "value": "min(calc(100vw / 1440), calc(100vh / 960))",
+        "purpose": "Design pixel on wide screens."
+      },
+      {
+        "name": "u-phone",
+        "value": "min(calc(100vw / 430), 1.4px)",
+        "purpose": "Design pixel on phones and portrait screens."
+      },
+      {
+        "name": "edge-px",
+        "value": "clip top + 0.5306 * clip height (settled floor line); edge0-px uses 0.8009 (opening)",
+        "purpose": "Where the scene switches from white to black; pins the band to the clip's floor."
+      }
+    ],
+    "media": {
+      "clip": "media/hero/final/clip.json",
+      "edgeStart": 0.8009,
+      "edgeEnd": 0.5306,
+      "settleTime": 6.458,
+      "rigLeft": 0.1677,
+      "rigRight": 0.6094,
+      "reducedMotionStill": "media/hero/final/hero-final.jpg",
+      "poster": "media/hero/final/hero-poster.jpg"
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one filled action: Curb Red, square, 48px.",
+      "html": "<a class=\"ds-btn-red\" href=\"#\">Get an event quote</a>",
+      "css": ".ds-btn-red { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; background: var(--red, #c40000); color: var(--white, #fff); font: 600 15px/1 var(--sans, 'Inter', system-ui, sans-serif); text-decoration: none; border-radius: 0; transition: background-color .2s cubic-bezier(.16,1,.3,1); } .ds-btn-red:hover { background: #a80000; } .ds-btn-red:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action on white: inset 1.5px ink stroke, fills ink on hover.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">Valet for your business</a>",
+      "css": ".ds-btn-line { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; background: transparent; color: var(--ink, #000); box-shadow: inset 0 0 0 1.5px var(--ink, #000); font: 600 15px/1 var(--sans, 'Inter', system-ui, sans-serif); text-decoration: none; border-radius: 0; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1); } .ds-btn-line:hover { background: var(--ink, #000); color: var(--white, #fff); } .ds-btn-line:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button on Ink",
+      "kind": "button",
+      "refersTo": "button-outline-on-ink",
+      "description": "The outline button inverted for the black floor (phones, reduced motion).",
+      "html": "<div class=\"ds-ink\"><a class=\"ds-btn-line-ink\" href=\"#\">Valet for your business</a></div>",
+      "css": ".ds-ink { background: var(--ink, #000); padding: 24px; } .ds-btn-line-ink { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; color: var(--white, #fff); box-shadow: inset 0 0 0 1.5px var(--white, #fff); font: 600 15px/1 var(--sans, 'Inter', system-ui, sans-serif); text-decoration: none; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1); } .ds-btn-line-ink:hover { background: var(--white, #fff); color: var(--ink, #000); } .ds-btn-line-ink:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Top bar on white: brand left; uppercase Menu, phone and red pill right.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav-brand\" href=\"#\">USA Valet Parking</a><div class=\"ds-nav-r\"><button type=\"button\">Menu <span aria-hidden=\"true\">&rarr;</span></button><a href=\"tel:+19167921055\">(916) 792-1055</a><a class=\"ds-nav-pill\" href=\"#\">Get a quote</a></div></header>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; padding: 28px 56px; background: var(--white, #fff); color: var(--ink, #000); border-top: 3px solid; border-image: linear-gradient(90deg, #ff0000 33.33%, #fff 33.33% 66.66%, #0000fe 66.66%) 1; } .ds-nav-brand { font: 600 15px/1 var(--sans, 'Inter', system-ui, sans-serif); letter-spacing: -.01em; color: var(--ink, #000); text-decoration: none; } .ds-nav-r { display: flex; align-items: center; gap: 34px; font: 500 11px/1 var(--sans, 'Inter', system-ui, sans-serif); letter-spacing: .1em; text-transform: uppercase; } .ds-nav-r a, .ds-nav-r button { color: var(--ink, #000); background: none; border: 0; padding: 12px 0; font: inherit; letter-spacing: inherit; text-transform: inherit; text-decoration: none; cursor: pointer; } .ds-nav-r a:hover, .ds-nav-r button:hover { text-decoration: underline; text-underline-offset: 5px; } .ds-nav-r a:focus-visible, .ds-nav-r button:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; } .ds-nav-r .ds-nav-pill { background: var(--red, #c40000); color: var(--white, #fff); padding: 14px 20px; } .ds-nav-r .ds-nav-pill:hover { background: #a80000; text-decoration: none; }"
+    },
+    {
+      "name": "Quote Pill",
+      "kind": "chip",
+      "refersTo": "quote-pill",
+      "description": "Outline pill on the black band; appears once the clip settles.",
+      "html": "<div class=\"ds-ink\"><a class=\"ds-quote\" href=\"#\">Get a quote</a></div>",
+      "css": ".ds-ink { background: var(--ink, #000); padding: 24px; } .ds-quote { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.9); color: var(--white, #fff); text-decoration: none; font: 500 11px/1 var(--sans, 'Inter', system-ui, sans-serif); letter-spacing: .1em; text-transform: uppercase; transition: background-color .2s cubic-bezier(.16,1,.3,1), color .2s cubic-bezier(.16,1,.3,1); } .ds-quote:hover { background: var(--white, #fff); color: var(--ink, #000); } .ds-quote:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Service Card",
+      "kind": "card",
+      "refersTo": "service-card",
+      "description": "Chromeless card on the band: line icon, serif title, tag below, body, arrow link; hairline separators.",
+      "html": "<ul class=\"ds-cards\"><li><a class=\"ds-card\" href=\"#\"><svg viewBox=\"0 0 38 38\" aria-hidden=\"true\"><path d=\"M5 29h28M7 29a12 12 0 0 1 24 0\"/><path d=\"M19 17v-3m-2.5 0h5\"/><path d=\"M3 33h32\"/></svg><h3>Hotels</h3><p class=\"ds-tag\">Most of what we do</p><p>Around-the-clock valet run as a revenue department, with audited ticketing.</p><span class=\"ds-go\">Hotel valet &rarr;</span></a></li><li><a class=\"ds-card\" href=\"#\"><svg viewBox=\"0 0 38 38\" aria-hidden=\"true\"><circle cx=\"19\" cy=\"19\" r=\"14\"/><path d=\"M16 11h6v5h5v6h-5v5h-6v-5h-5v-6h5z\"/></svg><h3>Hospitals</h3><p class=\"ds-tag\">Patients first</p><p>Door-side drop-off for patients and visitors, with a calm, unhurried team.</p><span class=\"ds-go\">Hospital valet &rarr;</span></a></li></ul>",
+      "css": ".ds-cards { display: flex; list-style: none; margin: 0; padding: 32px; background: var(--ink, #000); } .ds-cards li { width: 270px; padding: 0 30px; border-left: 1px solid rgba(255,255,255,.12); } .ds-cards li:first-child { border-left: 0; padding-left: 0; } .ds-card { display: block; color: var(--white, #fff); text-decoration: none; } .ds-card svg { width: 38px; height: 38px; display: block; stroke: var(--white, #fff); fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; } .ds-card h3 { margin: 22px 0 0; font: 700 26px/1.08 var(--serif, 'Playfair Display', 'Times New Roman', serif); min-height: 2.16em; } .ds-card .ds-tag { margin: 8px 0 0; font: 600 10px/1.3 var(--sans, 'Inter', system-ui, sans-serif); letter-spacing: .16em; text-transform: uppercase; color: rgba(255,255,255,.5); } .ds-card p { margin: 14px 0 0; font: 400 12.4px/1.6 var(--sans, 'Inter', system-ui, sans-serif); color: rgba(255,255,255,.72); } .ds-card .ds-go { display: inline-block; margin-top: 16px; font: 500 11px/1.4 var(--sans, 'Inter', system-ui, sans-serif); } .ds-card:hover .ds-go { text-decoration: underline; text-underline-offset: 4px; } .ds-card:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Menu Panel",
+      "kind": "nav",
+      "refersTo": "menu-panel",
+      "description": "Full-screen black menu: serif destinations in two columns, Signal Red hover, meta row above a hairline.",
+      "html": "<div class=\"ds-menu\"><nav><ul><li><a href=\"#\">Hotels</a></li><li><a href=\"#\">Restaurants</a></li><li><a href=\"#\">Weddings and events</a></li><li><a href=\"#\">Hospitals</a></li></ul></nav><div class=\"ds-menu-meta\"><a href=\"tel:+19167921055\">(916) 792-1055</a><span>500 Capitol Mall, Suite 2350, Sacramento</span></div></div>",
+      "css": ".ds-menu { background: var(--ink, #000); color: var(--white, #fff); padding: 28px 56px 48px; } .ds-menu ul { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 48px; } .ds-menu ul a { display: block; padding: 6px 0; font: 700 clamp(30px, 4vw, 60px)/1.12 var(--serif, 'Playfair Display', 'Times New Roman', serif); color: var(--white, #fff); text-decoration: none; } .ds-menu ul a:hover { color: var(--red-hi, #ff3b3b); } .ds-menu ul a:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; } .ds-menu-meta { display: flex; flex-wrap: wrap; gap: 12px 40px; margin-top: 56px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.14); font: 400 14px/1.6 var(--sans, 'Inter', system-ui, sans-serif); color: rgba(255,255,255,.66); } .ds-menu-meta a { color: var(--white, #fff); text-decoration: none; }"
+    },
+    {
+      "name": "Quote Section",
+      "kind": "custom",
+      "refersTo": "button-primary",
+      "description": "White two-column section: serif head, graphite body, red-underlined inline links, form in a 1px frame.",
+      "html": "<section class=\"ds-qform\"><div><h2>Request a quote</h2><p>Events get a written quote within one business day.</p><p><a href=\"#\">Open the quote form</a> or call <a href=\"tel:+19167921055\">(916) 792-1055</a></p></div><div class=\"ds-qframe\"></div></section>",
+      "css": ".ds-qform { display: grid; grid-template-columns: minmax(0,4fr) minmax(0,7fr); gap: 64px; padding: 64px 56px 64px 120px; background: var(--white, #fff); color: var(--ink, #000); } .ds-qform h2 { margin: 0; font: 700 60px/1 var(--serif, 'Playfair Display', 'Times New Roman', serif); letter-spacing: -.01em; } .ds-qform p { margin: 24px 0 0; max-width: 34ch; font: 400 16px/1.6 var(--sans, 'Inter', system-ui, sans-serif); color: #3d3d3d; } .ds-qform a { color: var(--ink, #000); font-weight: 600; text-decoration: none; box-shadow: inset 0 -1.5px 0 var(--red, #c40000); } .ds-qform a:focus-visible { outline: 2px solid var(--red-hi, #ff3b3b); outline-offset: 3px; } .ds-qframe { box-shadow: inset 0 0 0 1px rgba(0,0,0,.12); min-height: 320px; }"
+    },
+    {
+      "name": "Giant Letters",
+      "kind": "custom",
+      "refersTo": "giant",
+      "description": "Darken-blended serif letters that show on the white studio and vanish behind darker subjects.",
+      "html": "<div class=\"ds-giant-wrap\"><p class=\"ds-giant\">WHAT WE DO</p><div class=\"ds-car\"></div></div>",
+      "css": ".ds-giant-wrap { position: relative; height: 180px; background: var(--white, #fff); overflow: hidden; border-bottom: 40px solid var(--ink, #000); } .ds-car { position: absolute; left: 30%; bottom: 0; width: 40%; height: 60px; background: #0a0a0a; } .ds-giant { position: absolute; left: 0; bottom: 0; margin: 0; font: 700 160px/.8 var(--serif, 'Playfair Display', 'Times New Roman', serif); letter-spacing: -.02em; color: #e9e9e9; white-space: nowrap; mix-blend-mode: darken; }"
+    },
+    {
+      "name": "Speed Readout",
+      "kind": "custom",
+      "refersTo": "readout",
+      "description": "The one mono element: NN MPH with the brand's line beneath.",
+      "html": "<div class=\"ds-speed\"><b>42 MPH</b><span>Run fast, drive slowly.</span></div>",
+      "css": ".ds-speed { background: var(--white, #fff); color: var(--ink, #000); padding: 16px; } .ds-speed b { display: block; font: 400 10.5px/1 var(--mono, 'JetBrains Mono', ui-monospace, monospace); letter-spacing: .06em; font-variant-numeric: tabular-nums; } .ds-speed span { display: block; margin-top: 6px; font: 500 10px/1.2 var(--sans, 'Inter', system-ui, sans-serif); color: rgba(0,0,0,.55); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Studio Floor",
+    "overview": "**Creative North Star: \"The Studio Floor\"**\n\nEvery surface is one of two materials: a pure white seamless studio, and the flat black floor band the car stops on. The white is where the subject stands (the car, the valet, the podium, the headline in ink); the black is where the business is explained (services, clients, the footer, the menu). The edge between them is a hard horizontal line, never a gradient, and on the hero it is pinned to the clip's own floor line so the photograph and the page are one plane.\n\nThe system is quiet and exact, a launch film rather than a brochure. Type is ink Playfair Display at large sizes against generous white, Inter for everything that informs or acts, and JetBrains Mono for exactly one thing: the speed readout. There is one action colour, CTA red, and its brighter sibling appears only for emphasis and the card sweep. Edges are square, rules are 1px, and nothing casts a shadow. Motion is scrubbed by scroll, never played: the visitor drives the arrival.\n\nAll sizing is expressed in `u`, one 1440×960 design pixel, so the composition scales as a whole rather than reflowing piece by piece.",
+    "keyCharacteristics": [
+      "Two materials only: studio white (#fff) above, ink (#000) band below, split on a hard line.",
+      "One action colour (CTA red), one emphasis red, the flag stripe once.",
+      "Playfair Display 700 for anything large; Inter for UI and reading; mono only for the readout.",
+      "Square corners, 1px rules, no shadows, no card chrome.",
+      "Scroll-scrubbed motion on one ease curve; a full still alternative under reduced motion."
+    ],
+    "rules": [
+      {
+        "name": "The Two Materials Rule",
+        "body": "A surface is studio white or floor black. No greys, tints or gradients as section backgrounds. The only gradient in the system is the hero scene's hard stop, which reproduces the clip's floor line.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Red Rule",
+        "body": "Curb Red is the action and Signal Red is emphasis; a red that is neither is wrong. Each viewport has at most one filled red control besides the nav pill.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flag Once Rule",
+        "body": "The red/white/blue stripe is a single hairline at the top of the page (and inside the logo). It is never a divider, border or background elsewhere.",
+        "section": "colors"
+      },
+      {
+        "name": "The Serif Carries the Claim Rule",
+        "body": "Anything meant to be remembered (headline, title, client name, menu destination) is Playfair 700. Anything meant to be used (buttons, nav, facts, body) is Inter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Is a Gauge Rule",
+        "body": "JetBrains Mono appears only in the speed readout. It is an instrument, not a texture.",
+        "section": "typography"
+      },
+      {
+        "name": "The Floor Rule",
+        "body": "Every u-scaled UI size carries a px floor (`max(11px, 11u)`, `max(12px, 12.5u)`) so small text never shrinks past legibility on short or narrow screens.",
+        "section": "typography"
+      },
+      {
+        "name": "The No-Shadow Rule",
+        "body": "Nothing casts a shadow. A stroke is `inset 0 0 0 1px` (or 1.5px on buttons), nothing more.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Darken Rule",
+        "body": "Type that must sit behind the photographed subject is a light grey (Giant Grey) with `mix-blend-mode: darken` over the white studio: it shows on the backdrop and disappears behind anything darker. Use it only over the clip's white.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do build every surface from studio white (#fff) or floor black (#000), split on a hard line.",
+      "Do size in `u` (`calc(N * var(--u))`) and give small UI text a px floor with `max()`.",
+      "Do use Curb Red for actions only, with Curb Red, Pressed as its hover, and Signal Red only for emphasis, the sweep, hover on menu links and the focus ring.",
+      "Do set headlines, titles, client names and menu destinations in Playfair Display 700, and everything functional in Inter.",
+      "Do draw strokes as 1px hairlines or inset 1–1.5px box-shadows, and keep every corner square.",
+      "Do drive hero motion from scroll on the 0.2 scrub ease and the `cubic-bezier(.16,1,.3,1)` system ease, and ship a complete still alternative under reduced motion.",
+      "Do move copy onto the black floor on phones and in reduced motion rather than over the photographed subject.",
+      "Do draw icons as line SVGs (1.5 stroke, round caps), never as glyphs or emoji."
+    ],
+    "donts": [
+      "Don't add drop shadows, glows, rounded corners or card backgrounds.",
+      "Don't introduce greys, tints or gradients as section backgrounds, or warm the white.",
+      "Don't use Signal Red as a fill or a button colour, or add a second action colour.",
+      "Don't repeat the flag stripe as a divider or decoration; it appears once at the top.",
+      "Don't set a kicker or eyebrow label above a heading; the build ships none, and the heading speaks alone.",
+      "Don't use JetBrains Mono anywhere but the speed readout.",
+      "Don't play, loop or opacity-fade the hero video; it is only scrubbed.",
+      "Don't show client logos; client names are type."
+    ]
+  }
+}
