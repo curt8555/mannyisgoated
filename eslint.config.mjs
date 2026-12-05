@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Build tooling, captured references and agent skills are not app code.
+    "brand/**",
+    "reference/**",
+    ".agents/**",
+    ".claude/**",
   ]),
 ]);
 
